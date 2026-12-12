@@ -1,10 +1,10 @@
 # Pump.fun 6h Paper Sprint — Sharpest Sprint
 
-![competition](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg)
-![rank](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/vickyair1/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/vickyair1/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/reward.svg)
+[![make.fun](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+[![rank](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/vickyair1/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/rank.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/leaderboard)
+[![reward](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/vickyair1/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/reward.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
 
-Bounty: https://make.fun/c/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3
+Bounty: https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3
 
 A paper-trading bot built for the Pump.fun six-hour sprint. Most curves that complete do so inside their create slot, so the reachable winners are the ones that first traded far below their peak, survived the dip, and climbed back — that fingerprint is the entry signal.
 
