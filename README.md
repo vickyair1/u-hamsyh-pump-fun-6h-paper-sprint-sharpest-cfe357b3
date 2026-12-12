@@ -6,4 +6,6 @@
 
 Bounty: https://make.fun/c/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3
 
-Paper-trading bot for the Pump.fun 6h sprint: dip-proven probe book, early scalp sleeve with graduation to probe, breadth sleeves, staged loads at reserve milestones, banked partial exits, reserve/stall stops. Entry point `main.ts` (Node 22 TypeScript, no build step).
+A paper-trading bot built for the Pump.fun six-hour sprint. Most curves that complete do so inside their create slot, so the reachable winners are the ones that first traded far below their peak, survived the dip, and climbed back — that fingerprint is the entry signal.
+
+Three books run side by side: a core book of dip-proven probes with two staged loads as reserves cross 28 and 55 SOL, sliced profit banking, and reserve-trail/stall exits; a scalp book for newborn curves with a sane early creator buy and outside confirmation, graduating into core when it climbs far enough; and a filler book of 0.02 SOL round trips that keeps the 20-coin guardrail satisfied. Entry point is `main.ts` (Node 22 TypeScript, no build step); the strategy lives in `strategy.ts`.
